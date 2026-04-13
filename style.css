@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  text-align: center;
+  background: linear-gradient(to right, #ffdde1, #ee9ca7);
+}
+
+/* HERO */
+.hero {
+  padding: 70px 20px;
+  color: white;
+  animation: fadeIn 2s;
+}
+
+/* CARD DESIGN */
+.card {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* GALLERY */
+.gallery img {
+  width: 100px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* MAP */
+iframe {
+  width: 90%;
+  height: 200px;
+  border-radius: 10px;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  background: black;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .gallery img {
+    width: 80px;
+  }
+}
